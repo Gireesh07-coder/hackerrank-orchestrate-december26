@@ -1,0 +1,8749 @@
+{
+"case_36": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_1379",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_37": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_98",
+"scope_655",
+65.0
+],
+[
+"ad_98",
+"scope_656",
+35.0
+]
+],
+"probe_unalloc": 30.0
+},
+"case_38": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_329",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_41": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_147",
+"scope_140",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_43": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_333",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_44": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_1380",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_46": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_1082",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_47": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_162",
+"scope_177",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_48": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_160",
+"scope_173",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_49": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_72",
+"scope_666",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_50": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_287",
+47.0
+],
+[
+"ad_05",
+"scope_288",
+68.0
+]
+],
+"probe_unalloc": 51.0
+},
+"case_52": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_191",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_54": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_336",
+89.0
+],
+[
+"ad_42",
+"scope_336",
+71.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_55": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_47",
+"scope_338",
+60.0
+]
+],
+"probe_unalloc": 60.0
+},
+"case_57": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_1085",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_58": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_131",
+"scope_241",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_59": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_102",
+"scope_340",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_60": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_343",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_61": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_1087",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_62": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_136",
+"scope_675",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_63": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_345",
+83.0
+],
+[
+"ad_29",
+"scope_345",
+62.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_64": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_1089",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_65": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_347",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_67": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_124",
+"scope_349",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_68": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_1092",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_70": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_351",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_71": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_201",
+"scope_1094",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_72": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_1097",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_73": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_135",
+"scope_1100",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_74": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_352",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_75": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_1102",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_76": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_23",
+"scope_353",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_77": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_158",
+"scope_167",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_78": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_219",
+"scope_1104",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_80": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_178",
+"scope_221",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_81": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_355",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_82": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_135",
+"scope_1381",
+72.0
+],
+[
+"ad_136",
+"scope_1382",
+53.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_83": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_76",
+"scope_356",
+77.0
+]
+],
+"probe_unalloc": 78.0
+},
+"case_85": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_97",
+"scope_213",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_86": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_208",
+"scope_1106",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_87": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_12",
+"scope_360",
+65.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_88": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_289",
+81.0
+],
+[
+"ad_05",
+"scope_290",
+68.0
+]
+],
+"probe_unalloc": 17.0
+},
+"case_89": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_33",
+"scope_154",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_90": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_683",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_91": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_313",
+83.0
+],
+[
+"ad_61",
+"scope_314",
+64.0
+]
+],
+"probe_unalloc": 27.0
+},
+"case_93": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_215",
+"scope_1108",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_94": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_692",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_99": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_1111",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_100": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_1383",
+95.0
+],
+[
+"ad_128",
+"scope_1384",
+65.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_101": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_101",
+"scope_1113",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_102": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_13",
+"scope_361",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_103": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_1115",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_106": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_1118",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_107": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_156",
+"scope_160",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_109": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_61",
+"scope_366",
+67.0
+]
+],
+"probe_unalloc": 68.0
+},
+"case_111": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_140",
+"scope_370",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_112": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_172",
+"scope_204",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_113": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_311",
+45.0
+],
+[
+"ad_61",
+"scope_312",
+64.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_114": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_372",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_115": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_704",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_116": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_72",
+"scope_373",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_117": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_706",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_118": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_38",
+"scope_376",
+77.0
+]
+],
+"probe_unalloc": 78.0
+},
+"case_119": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_55",
+"scope_377",
+65.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_121": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_319",
+52.0
+],
+[
+"ad_93",
+"scope_320",
+70.0
+]
+],
+"probe_unalloc": 62.0
+},
+"case_122": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_101",
+"scope_326",
+71.0
+],
+[
+"ad_102",
+"scope_325",
+68.0
+]
+],
+"probe_unalloc": 37.0
+},
+"case_123": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_176",
+"scope_217",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_124": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_114",
+"scope_381",
+72.0
+]
+],
+"probe_unalloc": 73.0
+},
+"case_126": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_199",
+"scope_1120",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_127": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_197",
+"scope_1122",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_128": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_09",
+"scope_133",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_129": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_25",
+"scope_383",
+70.0
+]
+],
+"probe_unalloc": 70.0
+},
+"case_131": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_1125",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_132": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_1127",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_133": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_1130",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_134": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_148",
+"scope_142",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_135": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_61",
+"scope_384",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_138": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_295",
+58.0
+],
+[
+"ad_23",
+"scope_296",
+77.0
+]
+],
+"probe_unalloc": 46.0
+},
+"case_139": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_42",
+"scope_386",
+80.0
+]
+],
+"probe_unalloc": 80.0
+},
+"case_140": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_113",
+"scope_1133",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_141": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_101",
+"scope_387",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_142": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_1136",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_143": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_113",
+"scope_1385",
+82.0
+],
+[
+"ad_114",
+"scope_1386",
+63.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_145": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_93",
+"scope_389",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_147": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_55",
+"scope_391",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_148": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_47",
+"scope_722",
+60.0
+]
+],
+"probe_unalloc": 60.0
+},
+"case_149": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_393",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_150": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_723",
+62.0
+],
+[
+"ad_51",
+"scope_724",
+35.0
+]
+],
+"probe_unalloc": 28.0
+},
+"case_151": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_124",
+"scope_394",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_152": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_1139",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_153": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_309",
+80.0
+],
+[
+"ad_55",
+"scope_310",
+73.0
+]
+],
+"probe_unalloc": 43.0
+},
+"case_155": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_398",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_156": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_725",
+62.0
+],
+[
+"ad_11",
+"scope_726",
+35.0
+]
+],
+"probe_unalloc": 28.0
+},
+"case_157": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_1141",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_158": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_1387",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_160": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_1144",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_161": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_208",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_162": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_1146",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_164": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_400",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_165": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_135",
+"scope_1388",
+72.0
+],
+[
+"ad_136",
+"scope_1389",
+53.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_166": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_179",
+"scope_223",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_168": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_29",
+"scope_404",
+72.0
+]
+],
+"probe_unalloc": 73.0
+},
+"case_169": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_47",
+"scope_733",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_170": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_107",
+"scope_1149",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_171": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_1151",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_172": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_76",
+"scope_406",
+77.0
+]
+],
+"probe_unalloc": 78.0
+},
+"case_173": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_68",
+"scope_736",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_175": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_140",
+"scope_742",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_176": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_1154",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_177": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_408",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_178": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_744",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_179": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_409",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_180": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_411",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_182": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_307",
+60.0
+],
+[
+"ad_55",
+"scope_308",
+73.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_183": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_749",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_184": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_169",
+"scope_196",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_188": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_1156",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_189": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_139",
+"scope_415",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_190": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_102",
+"scope_1159",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_191": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_118",
+"scope_757",
+75.0
+]
+],
+"probe_unalloc": 75.0
+},
+"case_192": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_201",
+"scope_1161",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_193": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_102",
+"scope_1164",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_195": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_1390",
+60.0
+],
+[
+"ad_128",
+"scope_1391",
+90.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_196": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_170",
+"scope_198",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_197": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_417",
+69.0
+],
+[
+"ad_76",
+"scope_417",
+86.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_198": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_1167",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_199": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_51",
+"scope_419",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_200": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_81",
+"scope_200",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_201": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_760",
+80.0
+],
+[
+"ad_42",
+"scope_761",
+35.0
+]
+],
+"probe_unalloc": 45.0
+},
+"case_202": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_421",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_205": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_1392",
+85.0
+],
+[
+"ad_64",
+"scope_1393",
+55.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_207": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_1394",
+70.0
+],
+[
+"ad_132",
+"scope_1395",
+50.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_208": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_766",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_209": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_55",
+"scope_425",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_210": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_136",
+"scope_427",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_211": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_51",
+"scope_770",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_212": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_772",
+77.0
+],
+[
+"ad_124",
+"scope_773",
+35.0
+]
+],
+"probe_unalloc": 43.0
+},
+"case_213": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_774",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_214": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_86",
+"scope_778",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_215": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_82",
+"scope_781",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_216": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_195",
+"scope_1169",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_217": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_1172",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_218": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_429",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_219": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_13",
+"scope_137",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_221": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_1396",
+75.0
+],
+[
+"ad_140",
+"scope_1397",
+55.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_222": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_50",
+"scope_171",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_224": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_1398",
+45.0
+],
+[
+"ad_98",
+"scope_1399",
+75.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_225": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_71",
+"scope_432",
+75.0
+]
+],
+"probe_unalloc": 75.0
+},
+"case_226": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_76",
+"scope_433",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_227": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_124",
+"scope_435",
+77.0
+]
+],
+"probe_unalloc": 78.0
+},
+"case_228": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_199",
+"scope_1174",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_229": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_1177",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_231": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_25",
+"scope_438",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_232": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_101",
+"scope_440",
+67.0
+]
+],
+"probe_unalloc": 68.0
+},
+"case_233": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_301",
+96.0
+],
+[
+"ad_29",
+"scope_302",
+75.0
+]
+],
+"probe_unalloc": 44.0
+},
+"case_234": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_114",
+"scope_788",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_235": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_55",
+"scope_442",
+65.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_236": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_12",
+"scope_1179",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_237": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_1181",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_238": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_444",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_240": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_135",
+"scope_1184",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_241": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_210",
+"scope_1186",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_242": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_1188",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_243": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_447",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_244": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_150",
+"scope_146",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_245": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_34",
+"scope_449",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_246": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_207",
+"scope_1190",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_247": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_451",
+53.0
+],
+[
+"ad_132",
+"scope_451",
+67.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_249": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_193",
+"scope_792",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_250": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_161",
+"scope_175",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_251": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_183",
+"scope_235",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_253": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_453",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_254": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_128",
+"scope_454",
+80.0
+]
+],
+"probe_unalloc": 80.0
+},
+"case_255": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_61",
+"scope_798",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_256": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_86",
+"scope_800",
+60.0
+],
+[
+"ad_86",
+"scope_801",
+35.0
+]
+],
+"probe_unalloc": 25.0
+},
+"case_257": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_1192",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_258": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_108",
+"scope_802",
+70.0
+],
+[
+"ad_108",
+"scope_803",
+35.0
+]
+],
+"probe_unalloc": 35.0
+},
+"case_260": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_47",
+"scope_457",
+60.0
+]
+],
+"probe_unalloc": 60.0
+},
+"case_261": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_05",
+"scope_804",
+60.0
+],
+[
+"ad_05",
+"scope_805",
+35.0
+]
+],
+"probe_unalloc": 25.0
+},
+"case_263": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_61",
+"scope_459",
+67.0
+]
+],
+"probe_unalloc": 68.0
+},
+"case_264": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_1400",
+80.0
+],
+[
+"ad_25",
+"scope_1401",
+60.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_265": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_808",
+75.0
+],
+[
+"ad_34",
+"scope_809",
+35.0
+]
+],
+"probe_unalloc": 40.0
+},
+"case_266": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_810",
+65.0
+],
+[
+"ad_55",
+"scope_811",
+35.0
+]
+],
+"probe_unalloc": 30.0
+},
+"case_267": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_1194",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_268": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_203",
+"scope_1196",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_270": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_102",
+"scope_812",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_272": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_11",
+"scope_463",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_273": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_1199",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_274": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_1202",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_275": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_76",
+"scope_257",
+130.0
+]
+],
+"probe_unalloc": 25.0
+},
+"case_276": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_1204",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_277": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_1207",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_281": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_136",
+"scope_469",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_282": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_471",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_283": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_1210",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_285": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_1213",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_287": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_72",
+"scope_1216",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_288": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_1220",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_289": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_136",
+"scope_822",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_290": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_128",
+"scope_825",
+80.0
+]
+],
+"probe_unalloc": 80.0
+},
+"case_291": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_475",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_293": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_12",
+"scope_292",
+58.0
+],
+[
+"ad_13",
+"scope_291",
+62.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_294": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_152",
+"scope_150",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_295": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_828",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_296": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_1402",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_297": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_831",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_298": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_34",
+"scope_477",
+75.0
+]
+],
+"probe_unalloc": 75.0
+},
+"case_299": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_135",
+"scope_478",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_300": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_107",
+"scope_1223",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_302": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_117",
+"scope_229",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_303": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_1225",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_304": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_1227",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_305": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_213",
+"scope_1229",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_306": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_1232",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_307": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_480",
+75.0
+],
+[
+"ad_42",
+"scope_480",
+85.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_308": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_482",
+65.0
+],
+[
+"ad_132",
+"scope_482",
+55.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_309": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_38",
+"scope_484",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_311": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_132",
+"scope_486",
+60.0
+]
+],
+"probe_unalloc": 60.0
+},
+"case_312": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_838",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_313": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_1403",
+95.0
+],
+[
+"ad_82",
+"scope_1404",
+65.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_314": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_1235",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_315": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_487",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_316": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_25",
+"scope_843",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_317": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_151",
+"scope_148",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_318": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_154",
+"scope_156",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_319": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_1405",
+92.0
+],
+[
+"ad_38",
+"scope_1406",
+63.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_320": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_1407",
+55.0
+],
+[
+"ad_118",
+"scope_1408",
+85.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_322": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_102",
+"scope_488",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_323": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_05",
+"scope_490",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_325": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_1238",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_326": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_1240",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_327": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_86",
+"scope_492",
+60.0
+]
+],
+"probe_unalloc": 60.0
+},
+"case_328": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_1409",
+90.0
+],
+[
+"ad_118",
+"scope_1410",
+60.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_329": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_72",
+"scope_493",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_330": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_848",
+67.0
+],
+[
+"ad_23",
+"scope_849",
+35.0
+]
+],
+"probe_unalloc": 33.0
+},
+"case_331": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_1243",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_332": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_1411",
+70.0
+],
+[
+"ad_47",
+"scope_1412",
+50.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_333": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_1414",
+65.0
+],
+[
+"ad_72",
+"scope_1413",
+85.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_334": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_23",
+"scope_850",
+67.0
+],
+[
+"ad_23",
+"scope_851",
+35.0
+]
+],
+"probe_unalloc": 33.0
+},
+"case_335": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_34",
+"scope_853",
+75.0
+]
+],
+"probe_unalloc": 75.0
+},
+"case_336": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_1246",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_337": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_149",
+"scope_144",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_339": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_498",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_340": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_113",
+"scope_854",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_342": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_101",
+"scope_860",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_343": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_500",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_346": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_504",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_347": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_155",
+"scope_158",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_348": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_506",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_349": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_25",
+"scope_507",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_350": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_1249",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_351": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_38",
+"scope_865",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_352": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_299",
+69.0
+],
+[
+"ad_29",
+"scope_300",
+75.0
+]
+],
+"probe_unalloc": 71.0
+},
+"case_353": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_107",
+"scope_867",
+70.0
+],
+[
+"ad_108",
+"scope_868",
+35.0
+]
+],
+"probe_unalloc": 35.0
+},
+"case_354": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_1252",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_355": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_187",
+"scope_248",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_358": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_140",
+"scope_509",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_359": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_1255",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_360": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_68",
+"scope_511",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_361": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_513",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_362": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_874",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_364": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_1258",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_365": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_877",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_366": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_29",
+"scope_517",
+72.0
+]
+],
+"probe_unalloc": 73.0
+},
+"case_367": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_12",
+"scope_880",
+65.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_370": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_42",
+"scope_884",
+80.0
+]
+],
+"probe_unalloc": 80.0
+},
+"case_371": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_1261",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_372": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_118",
+"scope_886",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_374": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_305",
+88.0
+],
+[
+"ad_34",
+"scope_306",
+82.0
+]
+],
+"probe_unalloc": 37.0
+},
+"case_375": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_113",
+"scope_1415",
+82.0
+],
+[
+"ad_114",
+"scope_1416",
+63.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_376": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_205",
+"scope_1263",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_377": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_13",
+"scope_1266",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_378": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_175",
+"scope_215",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_379": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_207",
+"scope_1268",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_380": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_521",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_382": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_107",
+"scope_525",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_383": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_1417",
+70.0
+],
+[
+"ad_86",
+"scope_1418",
+50.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_384": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_1271",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_385": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_98",
+"scope_891",
+65.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_386": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_107",
+"scope_1419",
+80.0
+],
+[
+"ad_108",
+"scope_1420",
+60.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_387": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_892",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_388": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_216",
+"scope_1273",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_389": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_527",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_390": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_118",
+"scope_529",
+75.0
+]
+],
+"probe_unalloc": 75.0
+},
+"case_391": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_220",
+"scope_1275",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_392": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_1421",
+80.0
+],
+[
+"ad_25",
+"scope_1422",
+60.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_393": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_144",
+"scope_129",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_394": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_193",
+"scope_896",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_395": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_86",
+"scope_530",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_396": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_898",
+60.0
+],
+[
+"ad_47",
+"scope_899",
+35.0
+]
+],
+"probe_unalloc": 25.0
+},
+"case_397": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_208",
+"scope_1277",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_398": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_135",
+"scope_900",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_399": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_123",
+"scope_233",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_400": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_902",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_401": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_1423",
+70.0
+],
+[
+"ad_47",
+"scope_1424",
+50.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_402": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_1425",
+52.0
+],
+[
+"ad_68",
+"scope_1426",
+83.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_404": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_1427",
+87.0
+],
+[
+"ad_68",
+"scope_1428",
+58.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_406": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_114",
+"scope_534",
+72.0
+]
+],
+"probe_unalloc": 73.0
+},
+"case_407": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_1279",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_408": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_114",
+"scope_536",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_409": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_213",
+"scope_1281",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_411": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_171",
+"scope_202",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_412": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_146",
+"scope_135",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_413": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_127",
+"scope_1284",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_414": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_321",
+73.0
+],
+[
+"ad_93",
+"scope_322",
+70.0
+]
+],
+"probe_unalloc": 41.0
+},
+"case_415": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_166",
+"scope_185",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_416": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_107",
+"scope_1429",
+80.0
+],
+[
+"ad_108",
+"scope_1430",
+60.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_417": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_540",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_418": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_72",
+"scope_542",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_419": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_906",
+60.0
+],
+[
+"ad_05",
+"scope_907",
+35.0
+]
+],
+"probe_unalloc": 25.0
+},
+"case_421": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_546",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_422": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_547",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_423": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_64",
+"scope_909",
+70.0
+]
+],
+"probe_unalloc": 70.0
+},
+"case_424": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_157",
+"scope_165",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_425": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_1287",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_426": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_297",
+58.0
+],
+[
+"ad_23",
+"scope_298",
+77.0
+]
+],
+"probe_unalloc": 46.0
+},
+"case_427": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_185",
+"scope_244",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_429": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": true,
+"probe_alloc": [],
+"probe_unalloc": 140.0
+},
+"case_430": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_913",
+72.0
+],
+[
+"ad_68",
+"scope_914",
+35.0
+]
+],
+"probe_unalloc": 38.0
+},
+"case_431": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_550",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_432": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_23",
+"scope_552",
+67.0
+]
+],
+"probe_unalloc": 68.0
+},
+"case_433": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A6_creative_compliance_gate",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_253",
+110.0
+]
+],
+"probe_unalloc": 30.0
+},
+"case_434": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_64",
+"scope_918",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_435": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_220",
+"scope_1289",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_436": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_68",
+"scope_920",
+72.0
+]
+],
+"probe_unalloc": 73.0
+},
+"case_437": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_127",
+"scope_237",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_438": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_163",
+"scope_179",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_440": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_556",
+65.0
+],
+[
+"ad_29",
+"scope_556",
+80.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_441": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_47",
+"scope_921",
+60.0
+],
+[
+"ad_47",
+"scope_922",
+35.0
+]
+],
+"probe_unalloc": 25.0
+},
+"case_442": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_12",
+"scope_294",
+58.0
+],
+[
+"ad_13",
+"scope_293",
+62.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_443": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_923",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_444": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_925",
+60.0
+],
+[
+"ad_86",
+"scope_926",
+35.0
+]
+],
+"probe_unalloc": 25.0
+},
+"case_446": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_101",
+"scope_324",
+71.0
+],
+[
+"ad_102",
+"scope_323",
+51.0
+]
+],
+"probe_unalloc": 54.0
+},
+"case_447": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_05",
+"scope_930",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_448": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_1292",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_449": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_173",
+"scope_206",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_450": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_128",
+"scope_933",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_451": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_1294",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_452": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_1296",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_453": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_98",
+"scope_558",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_454": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_215",
+"scope_1299",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_455": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_216",
+"scope_1301",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_456": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_195",
+"scope_1303",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_457": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_167",
+"scope_189",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_458": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_159",
+"scope_169",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_459": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A6_creative_compliance_gate",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_1306",
+110.0
+]
+],
+"probe_unalloc": 30.0
+},
+"case_460": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_935",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_461": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_560",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_462": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_11",
+"scope_939",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_463": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_940",
+62.0
+],
+[
+"ad_93",
+"scope_941",
+35.0
+]
+],
+"probe_unalloc": 28.0
+},
+"case_464": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_11",
+"scope_943",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_465": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_1431",
+57.0
+],
+[
+"ad_38",
+"scope_1432",
+88.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_466": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_11",
+"scope_562",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_467": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_13",
+"scope_945",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_468": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_947",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_469": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_1309",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_470": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_101",
+"scope_564",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_471": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_153",
+"scope_152",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_472": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_51",
+"scope_949",
+62.0
+],
+[
+"ad_51",
+"scope_950",
+35.0
+]
+],
+"probe_unalloc": 28.0
+},
+"case_473": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_38",
+"scope_952",
+77.0
+]
+],
+"probe_unalloc": 78.0
+},
+"case_474": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_182",
+"scope_231",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_477": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_12",
+"scope_568",
+73.0
+],
+[
+"ad_13",
+"scope_568",
+57.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_479": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_181",
+"scope_227",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_480": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_955",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_481": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_107",
+"scope_572",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_482": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_101",
+"scope_574",
+67.0
+]
+],
+"probe_unalloc": 68.0
+},
+"case_483": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_1312",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_484": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_957",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_485": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_46",
+"scope_1315",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_486": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_165",
+"scope_183",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_487": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_05",
+"scope_576",
+60.0
+]
+],
+"probe_unalloc": 60.0
+},
+"case_488": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_961",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_490": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_317",
+85.0
+],
+[
+"ad_76",
+"scope_318",
+78.0
+]
+],
+"probe_unalloc": 41.0
+},
+"case_491": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_132",
+"scope_964",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_492": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_124",
+"scope_967",
+77.0
+]
+],
+"probe_unalloc": 78.0
+},
+"case_494": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_1318",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_495": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_1433",
+70.0
+],
+[
+"ad_132",
+"scope_1434",
+50.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_497": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_113",
+"scope_581",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_498": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_68",
+"scope_583",
+72.0
+]
+],
+"probe_unalloc": 73.0
+},
+"case_499": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_970",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_500": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_1435",
+75.0
+],
+[
+"ad_140",
+"scope_1436",
+55.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_501": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_164",
+"scope_181",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_502": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_01",
+"scope_1321",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_503": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_186",
+"scope_246",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_505": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_975",
+75.0
+],
+[
+"ad_118",
+"scope_976",
+35.0
+]
+],
+"probe_unalloc": 40.0
+},
+"case_507": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_586",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_510": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_132",
+"scope_590",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_512": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_11",
+"scope_980",
+62.0
+],
+[
+"ad_11",
+"scope_981",
+35.0
+]
+],
+"probe_unalloc": 28.0
+},
+"case_513": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_102",
+"scope_1323",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_514": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_93",
+"scope_983",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_515": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_1438",
+65.0
+],
+[
+"ad_72",
+"scope_1437",
+85.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_516": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_1325",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_517": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_1328",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_518": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_128",
+"scope_594",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_519": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_24",
+"scope_984",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_520": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_12",
+"scope_596",
+60.0
+],
+[
+"ad_13",
+"scope_596",
+70.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_521": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_598",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_522": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_93",
+"scope_600",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_523": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_1439",
+70.0
+],
+[
+"ad_86",
+"scope_1440",
+50.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_525": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_108",
+"scope_601",
+70.0
+]
+],
+"probe_unalloc": 70.0
+},
+"case_526": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_990",
+65.0
+],
+[
+"ad_98",
+"scope_991",
+35.0
+]
+],
+"probe_unalloc": 30.0
+},
+"case_528": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_174",
+"scope_211",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_529": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_93",
+"scope_994",
+62.0
+],
+[
+"ad_93",
+"scope_995",
+35.0
+]
+],
+"probe_unalloc": 28.0
+},
+"case_531": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_177",
+"scope_219",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_532": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_1441",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_533": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_1442",
+60.0
+],
+[
+"ad_42",
+"scope_1443",
+90.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_534": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_1331",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_535": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_605",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_536": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_205",
+"scope_1333",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_537": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_55",
+"scope_996",
+65.0
+],
+[
+"ad_55",
+"scope_997",
+35.0
+]
+],
+"probe_unalloc": 30.0
+},
+"case_538": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_23",
+"scope_999",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_539": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_143",
+"scope_127",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_541": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_250",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_542": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_108",
+"scope_606",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_543": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_1003",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_544": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_1006",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_545": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_98",
+"scope_608",
+65.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_546": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_29",
+"scope_1008",
+72.0
+],
+[
+"ad_29",
+"scope_1009",
+35.0
+]
+],
+"probe_unalloc": 38.0
+},
+"case_547": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_124",
+"scope_1011",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_548": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_113",
+"scope_609",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_550": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_145",
+"scope_131",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_551": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_136",
+"scope_613",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_552": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_1013",
+70.0
+],
+[
+"ad_64",
+"scope_1014",
+35.0
+]
+],
+"probe_unalloc": 35.0
+},
+"case_553": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_615",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_554": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_114",
+"scope_617",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_555": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_64",
+"scope_619",
+70.0
+]
+],
+"probe_unalloc": 70.0
+},
+"case_556": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_28",
+"scope_1015",
+72.0
+],
+[
+"ad_29",
+"scope_1016",
+35.0
+]
+],
+"probe_unalloc": 38.0
+},
+"case_557": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_51",
+"scope_1018",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_559": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_51",
+"scope_622",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_561": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_67",
+"scope_187",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_562": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_54",
+"scope_623",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_565": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_184",
+"scope_239",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_567": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_1025",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_568": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_09",
+"scope_627",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_569": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A4_discrete_booking_choice"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_1444",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_570": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_12",
+"scope_1335",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_571": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_23",
+"scope_628",
+67.0
+]
+],
+"probe_unalloc": 68.0
+},
+"case_572": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_1337",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_573": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_113",
+"scope_1340",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_574": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_1027",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_575": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_34",
+"scope_1029",
+75.0
+],
+[
+"ad_34",
+"scope_1030",
+35.0
+]
+],
+"probe_unalloc": 40.0
+},
+"case_576": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_61",
+"scope_1032",
+67.0
+]
+],
+"probe_unalloc": 68.0
+},
+"case_577": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_51",
+"scope_630",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_578": {
+"archetypes": [
+"A10_conditional_followup",
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_108",
+"scope_632",
+70.0
+]
+],
+"probe_unalloc": 70.0
+},
+"case_579": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_210",
+"scope_1342",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_580": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_82",
+"scope_634",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_581": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_1344",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_582": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_72",
+"scope_1347",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_584": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_42",
+"scope_1033",
+80.0
+],
+[
+"ad_42",
+"scope_1034",
+35.0
+]
+],
+"probe_unalloc": 45.0
+},
+"case_585": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_118",
+"scope_1035",
+75.0
+],
+[
+"ad_118",
+"scope_1036",
+35.0
+]
+],
+"probe_unalloc": 40.0
+},
+"case_586": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A7_test_design_feasibility",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_638",
+82.0
+],
+[
+"ad_76",
+"scope_638",
+73.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_587": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_1351",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_588": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_219",
+"scope_1353",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_589": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_1037",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_590": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_640",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_591": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_124",
+"scope_1039",
+77.0
+],
+[
+"ad_124",
+"scope_1040",
+35.0
+]
+],
+"probe_unalloc": 43.0
+},
+"case_592": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_315",
+69.0
+],
+[
+"ad_76",
+"scope_316",
+78.0
+]
+],
+"probe_unalloc": 57.0
+},
+"case_593": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_1041",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_595": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_1355",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_596": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_162",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_597": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_11",
+"scope_642",
+62.0
+]
+],
+"probe_unalloc": 63.0
+},
+"case_598": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_33",
+"scope_303",
+60.0
+],
+[
+"ad_34",
+"scope_304",
+82.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_599": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_58",
+"scope_1358",
+135.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_600": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_63",
+"scope_1445",
+50.0
+],
+[
+"ad_64",
+"scope_1446",
+80.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_601": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_13",
+"scope_1361",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_602": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_131",
+"scope_1047",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_603": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_67",
+"scope_1050",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_604": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_71",
+"scope_644",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_605": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_68",
+"scope_1053",
+72.0
+],
+[
+"ad_68",
+"scope_1054",
+35.0
+]
+],
+"probe_unalloc": 38.0
+},
+"case_606": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_50",
+"scope_1364",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_607": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification",
+"A8_benchmark_validity"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_1367",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_608": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_29",
+"scope_1056",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_609": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_140",
+"scope_646",
+65.0
+]
+],
+"probe_unalloc": 65.0
+},
+"case_610": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_123",
+"scope_1369",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_611": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_135",
+"scope_1058",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_612": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_197",
+"scope_1371",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_613": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_180",
+"scope_225",
+145.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_614": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_21",
+"scope_1373",
+116.0
+],
+[
+"ad_23",
+"scope_1373",
+19.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_617": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_92",
+"scope_1066",
+125.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_618": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_41",
+"scope_1447",
+95.0
+],
+[
+"ad_42",
+"scope_1448",
+65.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_619": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_82",
+"scope_647",
+80.0
+]
+],
+"probe_unalloc": 80.0
+},
+"case_620": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_64",
+"scope_1068",
+70.0
+],
+[
+"ad_64",
+"scope_1069",
+35.0
+]
+],
+"probe_unalloc": 35.0
+},
+"case_621": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_85",
+"scope_648",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_622": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_1070",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_624": {
+"archetypes": [
+"A1_ranked_capped_allocation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_117",
+"scope_1074",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_625": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_75",
+"scope_1375",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_626": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A4_discrete_booking_choice",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_82",
+"scope_649",
+160.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_627": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A3_outcome_record_qualification",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_203",
+"scope_1377",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_628": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_81",
+"scope_1449",
+60.0
+],
+[
+"ad_82",
+"scope_1450",
+90.0
+]
+],
+"probe_unalloc": 10.0
+},
+"case_629": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_76",
+"scope_1078",
+77.0
+]
+],
+"probe_unalloc": 78.0
+},
+"case_631": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A2_time_varying_and_shared_caps",
+"A7_test_design_feasibility"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_97",
+"scope_1451",
+80.0
+],
+[
+"ad_98",
+"scope_1452",
+50.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_632": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_168",
+"scope_194",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_634": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_37",
+"scope_653",
+155.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_635": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A3_outcome_record_qualification"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_139",
+"scope_654",
+130.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_638": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_188",
+"scope_1453",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_639": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A6_creative_compliance_gate"
+],
+"sample_rule_insufficient": true,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_188",
+"scope_1455",
+150.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_640": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_189",
+"scope_1458",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_641": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation"
+],
+"sample_rule_insufficient": false,
+"low_evidence": false,
+"probe_alloc": [
+[
+"ad_190",
+"scope_1460",
+120.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_642": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_107",
+"scope_1462",
+140.0
+]
+],
+"probe_unalloc": 0.0
+},
+"case_643": {
+"archetypes": [
+"A1_ranked_capped_allocation",
+"A5_experiment_interpretation",
+"A9_secondary_limit_special"
+],
+"sample_rule_insufficient": true,
+"low_evidence": true,
+"probe_alloc": [
+[
+"ad_107",
+"scope_1464",
+140.0
+]
+],
+"probe_unalloc": 0.0
+}
+}
