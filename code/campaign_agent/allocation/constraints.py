@@ -243,6 +243,11 @@ def _ad_limit(x: _Ctx, c: Candidate, block_opts: List[BookingOption], alt_opts: 
         x.add(c, "ad_limit", Outcome.HOLD, "limit_text_conflicts_with_dates", Certainty.AMBIGUOUS,
               detail=f"active by date but worded as {fam}: {row.reason}", source_ids=src, values=vals)
         return
+    if fam == "test_slot_terms":
+        x.add(c, "ad_limit", Outcome.PASS, "ad_limit", source_ids=src, values=vals)
+        x.add(c, "test_slot_terms", Outcome.INFO, "test_slot_terms_recorded",
+              detail=f"experiment-slot logistics, not a creative condition: {row.reason}", source_ids=src)
+        return
     if fam == "creative_requirement":
         x.add(c, "ad_limit", Outcome.PASS, "ad_limit", source_ids=src, values=vals)
         x.add(c, "creative_prerequisite", Outcome.HOLD, "creative_inspection_required",

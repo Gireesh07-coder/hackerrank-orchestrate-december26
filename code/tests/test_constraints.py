@@ -98,6 +98,20 @@ class RuleParsing(unittest.TestCase):
         self.assertEqual(classify_limit_reason("Placement cap for the flight.")[0], "plain")
         self.assertEqual(word_int("two"), 2)
 
+    def test_test_slot_quotes_are_not_creative_requirements(self):
+        slot = ("Signed placement clearance for the current rollout. The separate New York test slot is January 28. "
+                "Each arm must book 15 distinct eligible recipients.")
+        pdf = ("Both slots attach to this general PDF version and share the same US population rules. Standard "
+               "costs $28 total, needs 24 assigned users per arm.")
+        self.assertEqual(classify_limit_reason(slot)[0], "test_slot_terms")
+        self.assertEqual(classify_limit_reason(pdf)[0], "test_slot_terms")
+        # narrow scope: the plain clearance sentence and real creative conditions are unchanged
+        self.assertEqual(classify_limit_reason("Signed placement clearance for the current rollout.")[0], "plain")
+        self.assertEqual(classify_limit_reason("Signed placement clearance for the current rollout. The render must "
+                                               "show the logo.")[0], "creative_requirement")
+        self.assertEqual(classify_limit_reason("Cross-check this unit against the same placement sign-off. The "
+                                               "artwork must show the trim.")[0], "creative_requirement")
+
 
 # ---------------------------------------------------------------- single constraints
 
@@ -131,6 +145,16 @@ class DataConstraints(unittest.TestCase):
         cc = base(1).limit("l1", "scope_1", "ad_1", 40, reason="Provisional quote only.").run()
         d = cc.decision("ad_1@scope_1")
         self.assertEqual((d.verdict, d.primary_reason), (Verdict.HELD, "limit_text_conflicts_with_dates"))
+
+    def test_test_slot_quote_limit_is_a_plain_cap_not_a_hold(self):
+        reason = ("Signed placement clearance for the current rollout. The separate New York test slot is January 28. "
+                  "The agreed media floor is $22 for each arm. Each arm must book 15 distinct eligible recipients.")
+        cc = base(2).limit("l1", "scope_1", "ad_1", 47, reason=reason).run()
+        d = cc.decision("ad_1@scope_1")
+        self.assertEqual(d.verdict, Verdict.ELIGIBLE)
+        self.assertEqual(res(cc, "ad_1@scope_1", "test_slot_terms")[0].reason, "test_slot_terms_recorded")
+        self.assertIn("ad_limit:ad_1@scope_1", [k.cap_id for k in cc.caps])
+        self.assertEqual([k.amount_usd for k in cc.caps if k.cap_id == "ad_limit:ad_1@scope_1"], [Decimal("47")])
 
     def test_creative_requirement_limit_holds_with_reason(self):
         cc = base(2).limit("l1", "scope_1", "ad_1", 40, reason="The render must keep the logo visible.").run()

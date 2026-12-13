@@ -103,6 +103,35 @@ class RealConstraintShapes(unittest.TestCase):
             self.assertFalse(any(v == Verdict.ELIGIBLE for v, _ in verdicts(c).values()))
 
 
+class TestSlotQuotesAreNotCreativeHolds(unittest.TestCase):
+    """P2.0 / D2 regression: limit rows that quote experiment-slot logistics are not creative conditions."""
+
+    CORRECTED = {"case_50": ("ad_01@scope_287", "ad-limit_10"), "case_88": ("ad_01@scope_289", "ad-limit_13"),
+                 "case_433": ("ad_24@scope_253", "ad-limit_698"), "case_459": ("ad_24@scope_1306", "ad-limit_701")}
+
+    def test_four_candidates_no_longer_held_and_quote_preserved(self):
+        for case, (cid, lid) in self.CORRECTED.items():
+            d = ALL[case].decision(cid)
+            self.assertNotIn("creative_inspection_required", d.reasons, case)
+            self.assertEqual(d.verdict, Verdict.ELIGIBLE, case)
+            info = result(case, cid, "test_slot_terms")
+            self.assertEqual((info.outcome, info.reason, info.source_ids),
+                             (Outcome.INFO, "test_slot_terms_recorded", (lid,)))
+            self.assertEqual(result(case, cid, "ad_limit").outcome, Outcome.PASS)
+
+    def test_only_these_four_rows_use_the_family(self):
+        from campaign_agent.allocation.rules import classify_limit_reason
+        fams = collections.Counter(classify_limit_reason(l.reason)[0]
+                                   for ls in DS.limits_by_scope.values() for l in ls)
+        self.assertEqual(fams["test_slot_terms"], 4)
+        self.assertEqual(fams["creative_requirement"], 87)
+
+    def test_genuine_creative_holds_untouched(self):
+        for case, cid in (("case_71", "ad_200@scope_1094"), ("case_639", "ad_71@scope_1455"),
+                          ("case_52", "ad_71@scope_191")):
+            self.assertIn("creative_inspection_required", ALL[case].decision(cid).reasons, case)
+
+
 class WholeDataset(unittest.TestCase):
     def test_every_non_eligible_candidate_has_reason_and_every_result_is_structured(self):
         for cc in ALL.values():
@@ -136,7 +165,8 @@ class WholeDataset(unittest.TestCase):
     def test_coverage_counts(self):
         cnt = collections.Counter(d.verdict for cc in ALL.values() for d in cc.decisions)
         self.assertEqual(sum(cnt.values()), 1377)
-        self.assertEqual((cnt[Verdict.ELIGIBLE], cnt[Verdict.REJECTED], cnt[Verdict.HELD]), (898, 348, 131))
+        # P2.0 / D2: 4 false creative holds (test-slot quotes) corrected: was (898, 348, 131)
+        self.assertEqual((cnt[Verdict.ELIGIBLE], cnt[Verdict.REJECTED], cnt[Verdict.HELD]), (902, 348, 127))
 
     def test_deterministic_rerun(self):
         for c in ("case_17", "case_55", "case_642", "case_293"):

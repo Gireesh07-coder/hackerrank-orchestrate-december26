@@ -246,6 +246,10 @@ LIMIT_FAMILIES: Tuple[Tuple[str, "re.Pattern"], ...] = (
                                r"for the live booth returns|The live talent placement switches|The dealer calendar "
                                r"replaces|The cover slot is withdrawn)")),
     ("operations_approval", re.compile(r"^Updated operations approval for ")),
+    # Test-slot logistics quoted in an ad-limit row (dates, per-arm floors, fees, delivery/review days).
+    # They describe a separate experiment slot, not a condition on the rollout creative (P2.0 / D2).
+    ("test_slot_terms", re.compile(r"^Signed placement clearance for the current rollout\. The separate [\w ]+ test slot is |"
+                                   r"^Both slots attach to this general PDF version ")),
     ("creative_requirement", re.compile(
         r"(\bmust\b|\brequires?\b|\bneeds\b|only if|cleared only|Reserve only|\bexcluded\b|\bcannot\b|Do not ship|"
         r"outside th|not approved for this|names the other market|only cleared render|only approved presentation|"

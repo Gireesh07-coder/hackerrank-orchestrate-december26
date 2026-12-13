@@ -108,6 +108,12 @@ class RealStructures(unittest.TestCase):
     def test_case_55_zero_outcome_ad_unfunded(self):
         self.assertEqual(amounts("case_55"), {"ad_47@scope_338": Decimal("60")})
 
+    def test_corrected_false_holds_now_funded(self):
+        # P2.0 / D2: test-slot quotes no longer hold the rollout ad
+        self.assertEqual(amounts("case_433"), {"ad_24@scope_253": Decimal("110")})
+        self.assertEqual(RES["case_433"].unallocated_usd, Decimal("30"))
+        self.assertEqual(amounts("case_50"), {"ad_01@scope_287": Decimal("47"), "ad_05@scope_288": Decimal("68")})
+
     def test_no_partial_blocks_anywhere(self):
         for c, cc in CC.items():
             for st in cc.structures:
