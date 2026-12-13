@@ -2,10 +2,18 @@
 
 Labels: **[C]** confirmed by data or sample reproduction; **[S]** strongly supported; **[U]** unresolved.
 
+**Confirmed decisions (P2.0, approved by the user 2026-12-13).** These replace the earlier recommendations.
+- **D1:** ROUND_HALF_EVEN for reported metrics; ROUND_HALF_UP for financial calculations at defined boundaries; unrounded values for threshold checks (§1.3).
+- **D2:** the four false creative holds (case_50, 88, 433, 459) are corrected in P1.2 (limit family `test_slot_terms`), with regression tests.
+- **D3:** a creative hold is released only when every explicit requirement clause has verified supporting evidence (`p2_architecture.md` §5).
+- **D4:** creative evidence comes from a reviewed, structured inspection file. No paid vision API.
+- **D5:** historical actual metrics are preserved; projected booking metrics are added separately and labelled (§2.2).
+- **D6:** net value (*k* − *i*) · *q* − *c* only when the terms are supported, effective at the decision cutoff, and not double-counted (§2).
+
 **Global rules.**
 - **Single evidence interpretation.** Every metric reads P0 `CaseEvidence` and P1.1 `Candidate` aggregates, and every pass/fail reads P1.2 results. There is no second parser of report tables.
 - **Visibility.** `reported_on ≤ as_of`, the latest snapshot supersedes earlier ones, a NULL count means pending, and pending results are never filled from older settled snapshots (P0 R2–R3) [C].
-- **Arithmetic.** Exact `Fraction` and `Decimal` until display; display rounding at 2 dp (D1: half-even recommended, §1.3).
+- **Arithmetic.** Exact `Fraction` and `Decimal` until display; display rounding at 2 dp, half-even (D1, confirmed, §1.3).
 - **Missing values.** `null` means the value can't be reported, and `0` means a measured zero (contract) [C].
 
 ---
@@ -27,8 +35,10 @@ Labels: **[C]** confirmed by data or sample reproduction; **[S]** strongly suppo
 - `count` for max_confirmed_outcomes.
 - `percent` for secondaries.
 
-### 1.3 Display rounding [C evidence; D1]
-Half-even to 2 dp matched 10/10 distinguishing ties in the samples (discovery §2.2). Pass/fail is always decided on the exact value: 206/206 samples agree.
+### 1.3 Rounding [C evidence; D1 confirmed]
+- **Reported metrics** (`value` fields in `decision_metrics`, rates, ratios shown in rationale): ROUND_HALF_EVEN to 2 dp. This matched 10/10 distinguishing ties in the samples (discovery §2.2).
+- **Financial calculations at defined boundaries** (money amounts where a calculation is settled, such as the P1.3 objective value `round_half_up(value, 2)` and dollar figures derived from it): ROUND_HALF_UP, as already implemented in P1.1 `numeric.round_half_up`. Rounding happens only at the boundary, never in intermediate arithmetic.
+- **Threshold checks** (`meets_limit`, floors, caps, deadlines, budget fit): decided on the exact unrounded `Fraction` or `Decimal` value, never on a displayed value. 206/206 samples agree.
 
 ---
 
@@ -44,7 +54,14 @@ Inputs:
 | cost_per_outcome | `cost_per_outcome` / USD | *c* ÷ *q* | 244 entries; all match except 9 half-cent ties [C] |
 | max_confirmed_outcomes | `max_confirmed_outcomes` / count | *q* | 10/10 [C] |
 | net_value, request value *v* | `net_value` / USD | *v·q − c* (historical total; incentive not used because no request has both, 0/537) | 16/16 [C] |
-| net_value, contribution terms (question or limit text) | `net_value` / USD | (*k* − *i*) · *q* − *c*, where *k* is the contribution per outcome in force at the cutoff (P1.2 `ValueTerm`) and *i* is the request incentive | [S] (D6). Same algebra as the question's alternatives formula (case_59: "subtract the per-order incentive … then subtract the reservation price") |
+| net_value, contribution terms (question or limit text) | `net_value` / USD | (*k* − *i*) · *q* − *c*, where *k* is the contribution per outcome in force at the cutoff (P1.2 `ValueTerm`) and *i* is the request incentive | [S] (D6 confirmed). Same algebra as the question's alternatives formula (case_59: "subtract the per-order incentive … then subtract the reservation price"). Applied only when all three D6 conditions hold (below) |
+
+**D6 conditions (confirmed).** The contribution formula is used only when:
+1. **Supported:** *k* (and *i*, when subtracted) come from explicit terms in the question or a visible limit row, cited by `source_id`. No term is inferred.
+2. **Effective at the decision cutoff:** the term's effective date is ≤ `as_of`; a term that starts later (for example "next window") is not used.
+3. **Not double-counted:** the incentive is subtracted once; it is not subtracted when *k* is already stated net of it, and a request value *v* and a contribution *k* are never combined for the same outcomes.
+
+If any condition fails, `net_value` falls back to the request-value row above when that applies, or is reported as `null` with the reason. It is never estimated.
 
 ### 2.1 Missing, zero and pending handling
 
@@ -62,8 +79,9 @@ case_55 ad_46 shows the MEASURED_ZERO case:
 
 P1.1 counts over all 537 cases: 1336 measured, 10 zero, 31 pending (all 31 settle after the deadline).
 
-### 2.2 Booking options (blocks and alternatives) [S, D5]
-- Keep the historical confirmed primary (the sample convention).
+### 2.2 Booking options (blocks and alternatives) [S, D5 confirmed]
+- Keep the historical actual primary unchanged (the sample convention). A projection never overwrites or replaces it.
+- Projections are separate, explicitly labelled fields with `status: "projected"` and a stated basis. Rationale text names them as projected.
 - Add `projection: {outcomes: floor(price·q/c), net_value?, status: "projected", basis: "price × historical outcomes ÷ historical spend, rounded down"}`.
 - Examples: case_54 ad_41 projects 11 outcomes at $150; case_59 ad_101 projects 21 outcomes with net $46.65 (P1.3 values) [C].
 

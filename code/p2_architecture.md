@@ -4,7 +4,18 @@
 - Deterministic by default.
 - One evidence interpretation: P0, P1.1 and P1.2 are reused, never re-derived.
 - Every emitted claim carries `source_id`s.
-- An LLM is used only for visual perception (optional, D4) and never for money, eligibility, dates or constraints.
+- No LLM or paid vision API in the decision path (D4 confirmed). Creative evidence comes from a reviewed, structured inspection file. Nothing model-generated decides money, eligibility, dates or constraints.
+
+**Confirmed decisions (P2.0, approved by the user 2026-12-13).**
+
+| ID | Decision | Where it applies |
+|---|---|---|
+| D1 | ROUND_HALF_EVEN for reported metrics; ROUND_HALF_UP for financial calculations at defined boundaries; unrounded values for threshold checks | `metrics.py` display, P1.1 `numeric.round_half_up`, P1.2 thresholds (§2) |
+| D2 | Correct the four false creative holds (case_50, 88, 433, 459); add regression tests | Done in P2.0: P1.2 limit family `test_slot_terms` |
+| D3 | Release a creative hold only when every explicit requirement clause has verified supporting evidence | `creative/inspection.py`, P1.2 inspection hook (§5) |
+| D4 | Reviewed, structured creative inspection file; no paid vision API | `LedgerPerceiver` (§5) |
+| D5 | Preserve historical actual metrics; add separately labelled projected booking metrics | `metrics.py` `projection` field (metric spec §2.2) |
+| D6 | (contribution − incentive) × outcomes − spend only when the terms are supported, effective at the decision cutoff, and not double-counted | `metrics.py` net value (metric spec §2) |
 - No new dependencies. ffmpeg and Pillow are already present.
 
 ---
@@ -46,7 +57,9 @@ P2 modules **read** P1 objects and **never mutate** them. Releasing a creative h
   - `source_ids` per field.
 - **Rules:** `p2_metric_specification.md` §2–3.
 - **Pass/fail:** `meets_limit` is taken from P1.2's `secondary_threshold` and never recomputed separately (one decision). A unit test asserts that it equals an exact comparison.
-- **Display:** `Decimal` with half-even quantize to 0.01 (D1), trailing zeros trimmed.
+- **Rounding (D1):** reported values use `Decimal` half-even quantize to 0.01, trailing zeros trimmed. Money settled at a financial boundary uses the existing P1.1 `round_half_up`. Thresholds are never checked on rounded values.
+- **Projections (D5):** historical actuals stay in the core keys; projected booking metrics go only in a separate `projection` object labelled `status: "projected"`.
+- **Net value (D6):** the contribution formula is computed only when the metric spec §2 conditions hold; otherwise `null` with a reason.
 
 ## 3. `comparisons.py`
 - **Input:** `ComparisonAssessment` (P1.2), arm evidence (P0), inspection records (for treatment_unverified), the parsed asks, and the P1.3 unallocated budget.
@@ -68,10 +81,11 @@ P2 modules **read** P1 objects and **never mutate** them. Releasing a creative h
   - splits requirement clauses from the question or limit reason;
   - resolves structured clauses deterministically: CTA equality, exact copy substring, copy language, played-window duration (for example "maximum 4-second slot");
   - sends visual clauses to a `Perceiver` interface.
-- **Perceivers:**
+- **Release policy (D3, confirmed):** a hold is released only when every explicit requirement clause in the governing text has a `verified` verdict with cited supporting evidence (asset ID, frame timestamp or image hash, and the observation). A clause that is `not_met` turns the hold into a rejection; a clause that is missing, `cannot_determine` or unreviewed keeps the hold. Visual suitability alone never releases a hold.
+- **Perceivers (D4, confirmed):**
   - `NullPerceiver` (default): every visual clause returns `cannot_determine`, so the hold stays.
-  - `LedgerPerceiver`: reads a reviewed, committed inspection ledger (JSON with a hash per frame).
-  - `VisionModelPerceiver` (optional, D4): one call per (frame set, clause) with a strict JSON answer `{verdict, evidence}`, temperature 0, cached by hash, and token usage logged for `usage_report.md`.
+  - `LedgerPerceiver`: reads a reviewed, structured inspection file committed under `code/` (JSON: one record per asset and clause, with media sha256, frame timestamps or hashes, verdict, evidence text and reviewer). Records whose media hash does not match are ignored.
+  - No vision-model or other paid API perceiver is built (D4).
 - **`recommend.py`:** triggers and schema from `p2_creative_analysis.md` §6. A visual reference needs an inspection record.
 
 ## 6. `evidence_refs.py`, `rationale.py`, `schema.py`
@@ -112,23 +126,23 @@ An independent per-case verdict for `evaluation.md`, re-using the P1.3 verifier 
 
 | Sub-phase | Scope | Acceptance criteria |
 |---|---|---|
-| **P2.0** Decisions and patches | D1 rounding constant; D2 P1.2 limit-family fix (test-slot quotes); D5 and D6 conventions recorded | Approval received. After D2, only the 4 named candidates change verdict (proved by a digest diff). All existing tests pass |
+| **P2.0** Decisions and patches (done) | D1–D6 confirmed and recorded; D2 P1.2 limit-family fix (test-slot quotes) with regression tests | Done: only case_50, 88, 433, 459 change (per-case digest diff over 537 cases); verdicts 902 / 348 / 127 (was 898 / 348 / 131); 203 tests pass |
 | **P2.1** Metrics and evidence refs | `metrics.py`, `evidence_refs.py` | 37/37 samples: metric entry set equal; primary and secondary values equal under D1 (270/270); `meets_limit` 270/270; secondary and outcome report IDs cited, matching the sample sets (36–37/37). All 500 scored cases emit 1107 entries. Deterministic digest |
 | **P2.2** Analyzed comparisons | `comparisons.py` (analyzed) | 98/98 entries; the case_01 and case_32 numbers match the samples; banned-phrase test passes for all non-reliable grades; contaminated arms never pooled |
 | **P2.3** Asks and rationale | `asks.py`, `rationale.py` | Ask-template inventory over the 500 questions, with unmatched sentences listed. Sample rationales contain the same computed numbers (case_03, 04, 05, 06, 07, 34, 636, 637). Word count 15–60 |
 | **P2.4** Proposed tests and feasibility | `comparisons.py` (proposed) | Samples: 6/6 proposed entries present; case_636/637 feasibility fields exact. A10: proposals only where the condition is met (10). `fits_deadline` arithmetic tested on case_433 (Standard fails Feb 26 > 25; Accelerated fits) |
-| **P2.5** Creative inspection and recommendations | `creative/*`, the P1.2 inspection hook (approved) | With `NullPerceiver`, outputs are unchanged from P2.4 (no hold released). With a perceiver, every released hold has a clause-complete record; case_639 stays unfunded; case_249 / 394 / 71 / 192 / 78 / 588 resolve as in `p2_creative_analysis.md` §3. Each sample creative recommendation is reproduced with a reference and `source_id` |
+| **P2.5** Creative inspection and recommendations | `creative/*`, the reviewed inspection file, the P1.2 inspection hook (approved) | With `NullPerceiver`, outputs are unchanged from P2.4 (no hold released). With the `LedgerPerceiver`, every released hold has a clause-complete record; case_639 stays unfunded; case_249 / 394 / 71 / 192 / 78 / 588 resolve as in `p2_creative_analysis.md` §3. Each sample creative recommendation is reproduced with a reference and `source_id` |
 | **P2.6** Assembly, schema and evaluator | `assemble.py`, `schema.py`, the evaluation runner | The validator passes on all 537 rows (sample rows compared with `sample_output.csv`); `evaluation.md` has one verdict per scored case. `output.csv` generation stays gated on explicit approval |
 
 **Determinism and audit:**
 - The run digest covers inputs, P1 digests and the P2 outputs.
 - Frame caches and inspection ledgers are hashed.
-- Any model call is logged with model name, tokens and cache hit or miss.
+- No model calls are made in the run path (D4); `usage_report.md` records the run's model token usage and cost as zero.
 
 ---
 
 ## 9. Risks of this design
 
 - **Template coverage.** Ask and claim templates may miss question phrasings. Mitigation: unmatched directive sentences are surfaced (not guessed), and their coverage is a tracked metric.
-- **Perception dependency (D4).** Without a perceiver, the 59 G1–G4 cases keep their holds. Correct but low-scoring.
+- **Perception dependency (D4).** Without a reviewed inspection file, the G1–G4 cases keep their holds. Correct but low-scoring. The inspection file's coverage and review status are tracked.
 - **Additive keys** (`arm_results`, `projection`, `other_secondary`) are allowed by "add … fields when the request calls for them", but an evaluator might ignore them. The core keys always carry the essential numbers.
